@@ -32,12 +32,12 @@
     overflow-x: hidden;
   }
   .wiz *, .wiz *::before, .wiz *::after { box-sizing: border-box; }
-
+ 
   .wiz .web { position: fixed; top: 0; right: 0; width: min(46vw, 420px); pointer-events: none; z-index: 0; opacity: .5; }
   .wiz .city { position: fixed; left: 0; right: 0; bottom: 0; width: 100%; height: 22vh; min-height: 120px; pointer-events: none; z-index: 0; }
-
+ 
   .wiz .wrap { position: relative; z-index: 1; max-width: 1040px; margin: 0 auto; padding: 24px 20px 64px; }
-
+ 
   /* nav */
   .wiz .nav { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 52px; }
   .wiz .pill {
@@ -51,7 +51,7 @@
   .wiz .pill.current { box-shadow: 4px 4px 0 var(--cyan); }
   .wiz .pill:hover { transform: skewX(-10deg) translate(-2px, -2px); }
   .wiz a:focus-visible, .wiz button:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; }
-
+ 
   /* hero */
   .wiz .hero-title {
     font-family: "Anton", Impact, sans-serif; font-weight: 400;
@@ -71,7 +71,7 @@
     max-width: 56ch; margin: 0 auto 56px; text-align: center;
     color: var(--muted); font-size: 1rem; line-height: 1.6;
   }
-
+ 
   /* sections */
   .wiz .section { margin-bottom: 72px; }
   .wiz .section-head { margin: 0 0 8px; }
@@ -84,7 +84,7 @@
   }
   .wiz .section-title span { display: inline-block; transform: skewX(10deg); }
   .wiz .section-note { color: var(--muted); font-size: .9rem; line-height: 1.6; max-width: 60ch; margin: 18px 0 28px; }
-
+ 
   /* project cards, as comic panels */
   .wiz .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 30px 28px; }
   .wiz .card {
@@ -110,7 +110,7 @@
   .wiz .course { font-size: .78rem; color: var(--cyan); }
   .wiz .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 4px; }
   .wiz .tag { font-size: .74rem; background: #2a2244; color: var(--paper); padding: 2px 8px; border-radius: 3px; }
-
+ 
   .wiz .report {
     align-self: flex-start; font-size: .78rem; font-weight: 600; text-decoration: none;
     color: var(--ink); background: var(--cyan); padding: 4px 12px; border-radius: 3px;
@@ -118,10 +118,10 @@
     box-shadow: 3px 3px 0 var(--purple); transition: transform .15s ease;
   }
   .wiz .report:hover { transform: skewX(-8deg) translate(-2px, -2px); }
-
+ 
   .wiz .cta-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 8px; }
   .wiz .foot { text-align: center; margin-top: 48px; margin-bottom: 14vh; font-size: .78rem; color: var(--muted); }
-
+ 
   @media (prefers-reduced-motion: reduce) {
     .wiz .hero-title { animation: none; }
     .wiz .pill, .wiz .card, .wiz .report { transition: none; }
@@ -135,13 +135,13 @@
   gtag('js', new Date());
 </script>
 <body class="wiz">
-
+ 
   <!-- corner web -->
   <svg class="web" viewBox="0 0 400 400" fill="none" stroke="#f5f1ea" stroke-width="1.5" aria-hidden="true">
     <path d="M400 0 L0 0 M400 0 L0 90 M400 0 L0 200 M400 0 L90 400 M400 0 L200 400 M400 0 L400 400"/>
     <path d="M330 0 Q300 70 400 70 M250 0 Q215 140 400 140 M170 0 Q130 215 400 215 M90 0 Q50 300 400 295"/>
   </svg>
-
+ 
   <!-- skyline -->
   <svg class="city" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true">
     <circle cx="960" cy="70" r="46" fill="#ff2d55" opacity=".85"/>
@@ -152,28 +152,28 @@
       <rect x="748" y="92" width="6" height="8"/><rect x="1052" y="82" width="6" height="8"/>
     </g>
   </svg>
-
+ 
   <div class="wrap">
     <nav class="nav">
      <a href="/" class="pill pill-black">home</a>
      <a href="/background" class="pill pill-orange">Background</a>
      <a href="/projects" class="pill pill-black current">Projects</a>
     </nav>
-
+ 
     <header>
       <h1 class="hero-title">Projects</h1>
       <p class="hero-sub">Coursework from my cybersecurity degree, plus the things I build on my own to learn how systems work and how to defend them.</p>
     </header>
-
+ 
     <!-- ===================== SCHOOL PROJECTS ===================== -->
     <section class="section" aria-labelledby="school-h">
       <div class="section-head">
         <h2 class="section-title" id="school-h"><span>School projects</span></h2>
       </div>
       <p class="section-note">Hands-on work from my Network Security course and my team research project at Marist. For more projects, visit my github down below.</p>
-
+ 
       <div class="grid school">
-
+ 
         <article class="card">
           <div class="meta">
             <span class="status done">Completed</span>
@@ -186,7 +186,7 @@
             <span class="tag">NIDS / NSM</span><span class="tag">SELKS</span><span class="tag">Suricata</span><span class="tag">EveBox</span><span class="tag">Wireshark</span><span class="tag">MITRE ATT&amp;CK</span><span class="tag">incident report</span>
           </div>
         </article>
-
+ 
         <article class="card">
           <div class="meta">
             <span class="status done">Completed</span>
@@ -200,7 +200,7 @@
             <span class="tag">eslogger</span><span class="tag">process trees</span><span class="tag">ML classifiers</span><span class="tag">macOS</span><span class="tag">Python</span><span class="tag">automation</span><span class="tag">Blastdoor</span><span class="tag">Red Hat</span><span class="tag">containers</span>
           </div>
         </article>
-
+ 
         <article class="card">
           <div class="meta">
             <span class="status done">Completed</span>
@@ -213,7 +213,7 @@
             <span class="tag">VMware</span><span class="tag">Active Directory</span><span class="tag">Kali Linux</span>
           </div>
         </article>
-
+ 
         <article class="card">
           <div class="meta">
             <span class="status done">Completed</span>
@@ -226,7 +226,7 @@
             <span class="tag">Wireshark</span><span class="tag">packet analysis</span>
           </div>
         </article>
-
+ 
         <article class="card">
           <div class="meta">
             <span class="status done">Completed</span>
@@ -239,7 +239,7 @@
             <span class="tag">OSINT</span><span class="tag">Kali Linux</span><span class="tag">recon</span>
           </div>
         </article>
-
+ 
         <article class="card">
           <div class="meta">
             <span class="status done">Completed</span>
@@ -252,7 +252,7 @@
             <span class="tag">nmap</span><span class="tag">vulnerability scanning</span><span class="tag">Metasploitable</span>
           </div>
         </article>
-
+ 
         <article class="card">
           <div class="meta">
             <span class="status done">Completed</span>
@@ -265,29 +265,38 @@
             <span class="tag">REMnux</span><span class="tag">oledump</span><span class="tag">olevba</span><span class="tag">Hybrid Analysis</span><span class="tag">malware analysis</span>
           </div>
         </article>
-
-
+ 
+ 
       </div>
     </section>
-
+ 
     <!-- ===================== PERSONAL PROJECTS ===================== -->
     <section class="section" aria-labelledby="personal-h">
       <div class="section-head">
         <h2 class="section-title" id="personal-h"><span>Personal projects</span></h2>
       </div>
-      <p class="section-note">Builds I'm doing on my own time: a secure home network and a home server.</p>
-
+      <p class="section-note">Builds I'm doing on my own time: a cyber homelab, a secure home network, and a home server.</p>
+ 
       <div class="grid personal">
-
+ 
+        <article class="card">
+          <div class="meta"><span class="status">In progress</span></div>
+          <h3>Cyber homelab</h3>
+          <p>A sandbox in VMware Workstation 17 Pro for simulating attacks from Kali Linux against Metasploitable 2 and Windows 11, then defending with a pfSense firewall all on a host-only network isolated from the internet.</p>
+          <div class="tags">
+            <span class="tag">VMware</span><span class="tag">Kali Linux</span><span class="tag">Metasploitable 2</span><span class="tag">Windows 11</span><span class="tag">pfSense</span>
+          </div>
+        </article>
+ 
         <article class="card">
           <div class="meta"><span class="status">In progress</span></div>
           <h3>Home server</h3>
-          <p>One setup tying together a Linux PC, a Windows PC, and a Mac mini to streamline my workflow and keep every device on my network secured.</p>
+          <p>One setup tying together a Linux PC running Ubuntu, a Windows PC, and a laptop running Linux Mint streamline my workflow and keep every device on my network secured.</p>
           <div class="tags">
             <span class="tag">Linux</span><span class="tag">Windows</span><span class="tag">macOS</span><span class="tag">homelab</span>
           </div>
         </article>
-
+ 
         <article class="card">
           <div class="meta"><span class="status">In progress</span></div>
           <h3>Home network VLANs</h3>
@@ -296,17 +305,17 @@
             <span class="tag">pfSense</span><span class="tag">VLANs</span><span class="tag">segmentation</span>
           </div>
         </article>
-
+ 
       </div>
     </section>
-
+ 
     <div class="cta-row">
       <a href="https://github.com/MrAllen81" target="_blank" rel="noopener noreferrer" class="pill pill-orange">GitHub</a>
       <a href="/" class="pill pill-black">Back home</a>
     </div>
-
+ 
     <p class="foot">By: Tyler Allen.</p>
   </div>
-
+ 
 </body>
 </html>
